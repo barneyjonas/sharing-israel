@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sharing Israel</title>
+    <meta name="description" content="Main entry point for car sharing, scooter sharing, and bike sharing research websites in Israel.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell" id="app">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Sharing Israel home">
+          <span class="brand-mark" aria-hidden="true">SI</span>
+          <span data-i18n="brand">Sharing Israel</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#sites" data-i18n="navSites">Sites</a>
+          <a href="#status" data-i18n="navStatus">Status</a>
+          <a href="#method" data-i18n="navMethod">Method</a>
+        </nav>
+        <div class="lang-switch" aria-label="Language">
+          <button class="lang-btn active" type="button" data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="he">HE</button>
+          <button class="lang-btn" type="button" data-lang="de">DE</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="eyebrow">Independent research portals</p>
+            <h1 id="hero-title" data-i18n="heroTitle">Shared mobility websites for Israel</h1>
+            <p class="hero-text" data-i18n="heroText">
+              A single entry point for the car sharing, shared scooter, and shared bike directories.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-action" href="#sites" data-i18n="viewSites">View sites</a>
+              <a class="secondary-action" href="https://github.com/barneyjonas" data-i18n="githubProfile">GitHub profile</a>
+            </div>
+          </div>
+          <div class="coverage-panel" aria-label="Coverage summary">
+            <div class="map-frame">
+              <span class="city-dot telaviv"><span>Tel Aviv</span></span>
+              <span class="city-dot jerusalem"><span>Jerusalem</span></span>
+              <span class="city-dot eilat"><span>Eilat</span></span>
+              <span class="city-dot haifa"><span>Haifa</span></span>
+              <span class="route-line line-a"></span>
+              <span class="route-line line-b"></span>
+              <span class="route-line line-c"></span>
+            </div>
+            <div class="panel-stats">
+              <div>
+                <strong>3</strong>
+                <span data-i18n="siteCount">published sites</span>
+              </div>
+              <div>
+                <strong>9+</strong>
+                <span data-i18n="operatorCount">tracked operators</span>
+              </div>
+              <div>
+                <strong>2026</strong>
+                <span data-i18n="checkYear">latest checks</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="site-grid-section" id="sites" aria-labelledby="sites-title">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="sitesEyebrow">Directories</p>
+            <h2 id="sites-title" data-i18n="sitesTitle">Choose a sharing vertical</h2>
+          </div>
+          <div class="site-grid">
+            <article class="site-card">
+              <div class="card-topline">
+                <span class="mode-icon car-icon" aria-hidden="true"></span>
+                <span class="badge" data-i18n="liveBadge">Live</span>
+              </div>
+              <h3 data-i18n="carTitle">Car Sharing Israel</h3>
+              <p data-i18n="carText">Provider comparison, guide, FAQ, methodology, and source-backed operator data.</p>
+              <dl>
+                <div>
+                  <dt data-i18n="coverageLabel">Coverage</dt>
+                  <dd data-i18n="carCoverage">Car-sharing services in Israel</dd>
+                </div>
+                <div>
+                  <dt data-i18n="statusLabel">Status</dt>
+                  <dd data-i18n="publishedStatus">Published on GitHub Pages</dd>
+                </div>
+              </dl>
+              <div class="card-actions">
+                <a class="primary-action small" href="https://barneyjonas.github.io/carsharing-israel/" data-i18n="openSite">Open site</a>
+                <a class="text-link" href="https://github.com/barneyjonas/carsharing-israel" data-i18n="openRepo">Repository</a>
+              </div>
+            </article>
+
+            <article class="site-card">
+              <div class="card-topline">
+                <span class="mode-icon scooter-icon" aria-hidden="true"></span>
+                <span class="badge" data-i18n="liveBadge">Live</span>
+              </div>
+              <h3 data-i18n="scooterTitle">Scooter Sharing Israel</h3>
+              <p data-i18n="scooterText">Bird, Lime, Dott, and Scooty with operating areas, rules, feeds, and source links.</p>
+              <dl>
+                <div>
+                  <dt data-i18n="coverageLabel">Coverage</dt>
+                  <dd data-i18n="scooterCoverage">4 visible shared scooter operators</dd>
+                </div>
+                <div>
+                  <dt data-i18n="statusLabel">Status</dt>
+                  <dd data-i18n="publishedStatus">Published on GitHub Pages</dd>
+                </div>
+              </dl>
+              <div class="card-actions">
+                <a class="primary-action small" href="https://barneyjonas.github.io/scooter-sharing-israel/" data-i18n="openSite">Open site</a>
+                <a class="text-link" href="https://github.com/barneyjonas/scooter-sharing-israel" data-i18n="openRepo">Repository</a>
+              </div>
+            </article>
+
+            <article class="site-card">
+              <div class="card-topline">
+                <span class="mode-icon bike-icon" aria-hidden="true"></span>
+                <span class="badge" data-i18n="liveBadge">Live</span>
+              </div>
+              <h3 data-i18n="bikeTitle">Bike Sharing Israel</h3>
+              <p data-i18n="bikeText">Metrofun and Jerufun with tariffs, cities, station data notes, and verification status.</p>
+              <dl>
+                <div>
+                  <dt data-i18n="coverageLabel">Coverage</dt>
+                  <dd data-i18n="bikeCoverage">2 confirmed shared bike operators</dd>
+                </div>
+                <div>
+                  <dt data-i18n="statusLabel">Status</dt>
+                  <dd data-i18n="publishedStatus">Published on GitHub Pages</dd>
+                </div>
+              </dl>
+              <div class="card-actions">
+                <a class="primary-action small" href="https://barneyjonas.github.io/bike-sharing-israel/" data-i18n="openSite">Open site</a>
+                <a class="text-link" href="https://github.com/barneyjonas/bike-sharing-israel" data-i18n="openRepo">Repository</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="status-band" id="status" aria-labelledby="status-title">
+          <div>
+            <p class="eyebrow" data-i18n="statusEyebrow">Publication status</p>
+            <h2 id="status-title" data-i18n="statusTitle">All three websites are live</h2>
+          </div>
+          <ul class="status-list">
+            <li><span data-i18n="carTitle">Car Sharing Israel</span><strong>HTTP 200</strong></li>
+            <li><span data-i18n="scooterTitle">Scooter Sharing Israel</span><strong>HTTP 200</strong></li>
+            <li><span data-i18n="bikeTitle">Bike Sharing Israel</span><strong>HTTP 200</strong></li>
+          </ul>
+        </section>
+
+        <section class="method-section" id="method" aria-labelledby="method-title">
+          <p class="eyebrow" data-i18n="methodEyebrow">Method</p>
+          <h2 id="method-title" data-i18n="methodTitle">Separate sites, one hub</h2>
+          <p data-i18n="methodText">
+            Each vertical stays in its own repository and can be updated independently. This hub only links to the published sites and summarizes the current scope.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span data-i18n="footerText">Sharing Israel hub. Last hub update: 23 June 2026.</span>
+        <a href="https://github.com/barneyjonas/sharing-israel" data-i18n="footerRepo">Hub repository</a>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
